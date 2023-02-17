@@ -28,23 +28,23 @@ To contribute to this project, you need to upload your assets following a folder
 - v1.0
   - Materials
   - Models
-    - Restaurant.fbx
-    - 3dMap.fbx
+    - *Restaurant.fbx*
+    - *3dMap.fbx*
   - Prefabs
     - Shop
-      - ShopItem.prefab
-      - ShopIngredient.prefab
+      - *ShopItem.prefab*
+      - *ShopIngredient.prefab*
       - Variants
-        - ShopIconOnly.prefab
+        - *ShopIconOnly.prefab*
     - Dummy
   - Scenes
   - Scripts
     - Shop
-      - ShopUIController.cs
-      - ShopItemBehaviour.cs
+      - *ShopUIController.cs*
+      - *ShopItemBehaviour.cs*
       - Shop.cs
     - Restaurant
-      - RestaurantController.cs
-      - DishItemController.cs
-      - Dish.cs
+      - *RestaurantController.cs*
+      - *DishItemController.cs*
+      - *Dish.cs*
   - Textures
