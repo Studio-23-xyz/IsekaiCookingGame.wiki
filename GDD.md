@@ -8,13 +8,13 @@
 ## Game Modes: 
 	Single player
 ## Target Audience: 
-* 	Age: All ages.
-* 	Visual novel enthusiasts: Visual novel fans are likely to enjoy the story-based and decision-making aspects of your game.
-* 	Adventure gamers: Adventure game fans are likely to appreciate the exploration and puzzle-solving elements of your game.
-* 	Cooking enthusiasts: Players who are interested in cooking may be drawn to the cooking mechanics and recipes in your game.
-* 	Anime/manga fans: Since visual novels often feature anime/manga-style art, your game may appeal to fans of this art style.
-* 	Female gamers: Since cooking and romance are often associated with female interests, your game may have a higher appeal to female gamers.
-* 	Casual gamers: Your game's story-driven and accessible gameplay may appeal to more casual gamers.
+* 	**Age:** All ages.
+* 	**Visual novel enthusiasts:** Visual novel fans are likely to enjoy the story-based and decision-making aspects of your game.
+* 	**Adventure gamers:** Adventure game fans are likely to appreciate the exploration and puzzle-solving elements of your game.
+* 	**Cooking enthusiasts:** Players who are interested in cooking may be drawn to the cooking mechanics and recipes in your game.
+* 	**Anime/manga fans:** Since visual novels often feature anime/manga-style art, your game may appeal to fans of this art style.
+* 	**Female gamers:** Since cooking and romance are often associated with female interests, your game may have a higher appeal to female gamers.
+* 	**Casual gamers:** Your game's story-driven and accessible gameplay may appeal to more casual gamers.
  
 ## Core Idea: 
 * 	The player takes on the role of a chef who wants to become the best cook in the world.
@@ -51,19 +51,19 @@ This is a story-based adventure cooking game. In this cooking game, players take
 The main objective of the game is to become the best chef in the world by satisfying customers with delicious dishes. Players must manage their inventory, time, and resources to create new and unique recipes, unlock new ingredients and equipment, and progress through the story.
 
 ## Game Logic
-* 	Ingredient Management: The player must manage their inventory of ingredients by purchasing new ingredients from the market and using them to create dishes that will satisfy their customers.
-* 	Recipe Creation: The player has the freedom to create any dish they like, using any combination of ingredients and cooking methods they can come up with. This allows for endless possibilities and encourages creativity.
-* 	Customer Satisfaction: The player's success in the game depends on their ability to satisfy the unique tastes and preferences of their customers. Each customer may have different expectations and criteria for what they consider a "good" meal, which adds a challenge to the gameplay.
-* 	Story mode: The plot will depend on the actions and performance of the players.
+* 	**Ingredient Management:** The player must manage their inventory of ingredients by purchasing new ingredients from the market and using them to create dishes that will satisfy their customers.
+* 	**Recipe Creation:** The player has the freedom to create any dish they like, using any combination of ingredients and cooking methods they can come up with. This allows for endless possibilities and encourages creativity.
+* 	**Customer Satisfaction:** The player's success in the game depends on their ability to satisfy the unique tastes and preferences of their customers. Each customer may have different expectations and criteria for what they consider a "good" meal, which adds a challenge to the gameplay.
+* 	**Story mode:** The plot will depend on the actions and performance of the players.
  
 
 ## Mechanics
 ### Ingredient Management 
-* 	Limited Inventory: The player can only carry a certain number of ingredients in their inventory at a time, which means they need to manage what they have carefully and make strategic purchases from the market.
-* 	Ingredient Quality: Different ingredients may have different type of flavour, which could affect the final quality of the dish. The player may need to decide what flavoured or what type of ingredient player want to buy to serve the customer.
-* 	Ingredient Availability: At any time, the market will have any kind of ingredient. The player just needs to purchase it if they have the required money. But we are planning to update this, special inventory will be available in some certain time. [Not implemented yet]
-* 	Search Inventory: Once a player has a large inventory, they can search or filter it according to the flavors and type.
-* 	Ingredient Combinations: The player may need to experiment with different ingredient combinations to find the perfect balance for their dishes. The combination will depend on the customer's preferences.   
+* 	**Limited Inventory:** The player can only carry a certain number of ingredients in their inventory at a time, which means they need to manage what they have carefully and make strategic purchases from the market.
+* 	**Ingredient Quality:** Different ingredients may have different type of flavour, which could affect the final quality of the dish. The player may need to decide what flavoured or what type of ingredient player want to buy to serve the customer.
+* 	**Ingredient Availability:** At any time, the market will have any kind of ingredient. The player just needs to purchase it if they have the required money. But we are planning to update this, special inventory will be available in some certain time. [Not implemented yet]
+* 	**Search Inventory:** Once a player has a large inventory, they can search or filter it according to the flavors and type.
+* 	**Ingredient Combinations:** The player may need to experiment with different ingredient combinations to find the perfect balance for their dishes. The combination will depend on the customer's preferences.   
  ![image](https://user-images.githubusercontent.com/52622064/220552813-6085bed3-e9c3-482f-bd3c-1f54b9211559.png)
     
 ![image](https://user-images.githubusercontent.com/52622064/220553276-ef41b235-7a8a-4e60-a6e0-d262ab0bd7e4.png)
