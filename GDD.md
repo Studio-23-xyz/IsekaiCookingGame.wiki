@@ -108,5 +108,70 @@ The main objective of the game is to become the best chef in the world by satisf
 * 	Late Game: In the final stages of the game, the player may be required to complete more difficult quests or challenges to progress the story. They may also more demanding customers. During this phase, the player's focus may shift from learning and mastering new mechanics to applying what they've learned to complete the game's ultimate objective, which is to become the best cook in the world.
 * 	Progression Barriers: Throughout the game, the player may encounter barriers to their progression, such as running out of ingredients, or difficult customers. Overcoming these barriers may require the player to think creatively, manage their ingredients effectively, or improve their cooking skills through practice and experimentation.
 * 	Rewards: As the player progresses through the game, they may earn rewards such as new ingredients, recipes, equipment, more money, or even story content. These rewards can provide a sense of accomplishment and help the player to overcome future challenges.
+
+# Game Elements
+### Environment Art
+* 	The game's visual style resembles that of a comic book or graphic novel, with a series of illustrations and speech bubbles conveying the story.
+* 	The background images will change based on the location, such as a restaurant, a market, or any scenes.
+* 	Each location has its own unique atmosphere and details, such as ambient sounds and visual effects.
+* 	The characters in the game will have their own distinct appearances, personalities, and animations to bring them to life.
+* 	The user interface will be designed to be simple and intuitive, with clear navigation and easy-to-read text.
+### Characters
+* 	Each character in the game has their own unique backstory and occupation, which affects their personality and the types of food they enjoy.
+* 	Characters will have their own food preferences, such as spicy or sweet, and flavor preferences, such as sour or savory.
+* 	The player will need to pay attention to each character's preferences to create the perfect dish that will satisfy their needs.
+* 	Some characters may be more difficult to please than others and may require specific ingredients or preparation methods to be happy.
+* 	As the player progresses through the game, they will encounter new characters and learn more about their individual stories and preferences.
+* 	The characters will have different art styles making them feel distinct and memorable, and their dialogue will reflect their unique personalities and experiences.
+
+For more information of our game characters 
+Click here: [Character Information](https://brainstationo365-my.sharepoint.com/:x:/g/personal/ziad_brainstation-23_com/EcoMqiVj1sxGhgcOmog7TfgBZVl82GN92jhcxoyyKOMNGQ?e=k3HJEX)
  
+
+# Game Play I/O Controls & GUI Interfaces
+## Game Play I/O Controls
+### Input Controls:
+* 	Tap: to continue the game or story progression
+* 	Drag: to move ingredients from inventory to the magic pot
+* 	Tap on dish: to serve customers
+* 	Filter: to find specific ingredients from market or inventory
+* 	Type and Search: to search for a particular ingredient from market or inventory
+
+### Output Controls:
+Visual feedback: to show the progress of story, customer feedback and reward money
+
+### GUI Interfaces
+* 	Main menu: The main menu will have buttons for starting the game, continue the save game, accessing settings and options, and quitting the game.
+* 	Inventory screen: The inventory screen will show all available ingredients the player has in their inventory. It will also have options to filter and search for specific ingredients.
+* 	Cooking screen: The cooking screen will allow the player to drag and drop ingredients from their inventory to the magic pot. It will also show the outcome of the dish.
+* 	Customer screen: The customer screen will show the customer's order, their satisfaction level with a dialogue, customer money reward and any comments they may have.
+* 	Market screen: The market screen will allow the player to buy ingredients to refill their inventory.
+* 	Settings screen: The settings screen will allow the player to adjust game settings such as sound and graphics.
+* 	Progression screen: The progression screen will show the players or story progress through the game and any rewards or achievements they may have earned.
+
+The GUI interfaces will be designed to be user-friendly and easy to navigate, with clear and concise instructions for each screen. The color scheme and overall design will also be consistent with the game's theme and aesthetic. 
+ 
+# Visual & Audio Features
+### Visual Features:
+* 	The game uses a anime art style to give it a light-hearted and fun feel.
+* 	The game features colorful and vibrant graphics to make it more interactive.
+* 	The user interface is designed to be intuitive and easy to use, with clear icons and labels.
+* 	Different and unique character designs to make them stand out from each other.
+* 	Detailed backgrounds, such as a market, kitchen, dish inventory or story transaction.
+### Audio Features:
+* 	The game features cheerful and upbeat background music to create a lively atmosphere.
+* 	Sound effects are used to give feedback to the player for actions such as selecting ingredients or serving dishes. [not implemented yet]
+* 	The game may include voice acting for characters to bring them to life and add personality to the game. [not implemented yet]
+
+# System Parameters & Minimum Requirements
+## System parameters
+* 	Operating system: Android.
+* 	Device requirements: 
+* 	Internet connectivity: No need. But to update the game may require an internet connection to access updated features.
+*  	Language support: English.
+
+## Minimum device requirement ## Minimum device requirement
+* 	Android version: 6
+* 	Ram: 4GB
+* 	Processor: Snapdragon 425
 
