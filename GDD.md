@@ -2,7 +2,7 @@
 # Game Overview
 
 ## Game Title 
-           “Master Chief 23”
+           “Master Chief 23” [Not finalize yet]
 ## Game Genre 
 	Visual Novel, adventure, cooking
 ## Game Modes 
