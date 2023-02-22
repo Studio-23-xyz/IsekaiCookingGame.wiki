@@ -1,5 +1,5 @@
 
-# 1.Game Overview
+# Game Overview
 
 ## Game Title: 
            “Master Chief 23”
