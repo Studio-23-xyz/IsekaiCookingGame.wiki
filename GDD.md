@@ -1,13 +1,13 @@
 
 # Game Overview
 
-## Game Title: 
+## Game Title 
            “Master Chief 23”
-## Game Genre: 
+## Game Genre 
 	Visual Novel, adventure, cooking
-## Game Modes: 
+## Game Modes 
 	Single player
-## Target Audience: 
+## Target Audience 
 * 	**Age:** All ages.
 * 	**Visual novel enthusiasts:** Visual novel fans are likely to enjoy the story-based and decision-making aspects of your game.
 * 	**Adventure gamers:** Adventure game fans are likely to appreciate the exploration and puzzle-solving elements of your game.
@@ -16,7 +16,7 @@
 * 	**Female gamers:** Since cooking and romance are often associated with female interests, your game may have a higher appeal to female gamers.
 * 	**Casual gamers:** Your game's story-driven and accessible gameplay may appeal to more casual gamers.
  
-## Core Idea: 
+## Core Idea 
 * 	The player takes on the role of a chef who wants to become the best cook in the world.
 * 	The gameplay revolves around selecting ingredients from the inventory to create dishes and serving them to customers.
 * 	There may be a thousand ingredients or more.
@@ -27,7 +27,7 @@
 * 	The game may feature a variety of different customers, each with their own unique preferences and personalities.
 * 	As the player progresses, they may unlock new ingredients, recipes, and equipment to enhance their cooking abilities.
 * 	The player may need to manage their time and resources carefully to keep up with demand and complete orders in a manner.
-## Goal: 
+## Goal 
 * 	Become the best chef in the world.
 * 	Build a successful culinary career by completing various mastering recipes, and advancing through different mysterious stories.
 * 	Explore new adventures.
@@ -36,7 +36,7 @@
 * 	Complete various culinary challenges, such as preparing meals for the different tastes of customers
  
 
-## The topic of the game: 
+## The topic of the game 
 * 	**Culinary arts:** A game that focuses on the art and science of cooking, exploring various cuisines, ingredients.
 * 	**Restaurant management:** A game that simulates running a restaurant, including inventory, and finances.
 * 	**Story based:** The player's customer service will influence the game's progression and storyline.
@@ -69,7 +69,7 @@ The main objective of the game is to become the best chef in the world by satisf
 ![image](https://user-images.githubusercontent.com/52622064/220553276-ef41b235-7a8a-4e60-a6e0-d262ab0bd7e4.png)
     
 
-### Recipe creation:
+### Recipe creation
 * 	**Ingredient Compatibility:** The player may need to experiment with different ingredient combinations to find the best ones for each dish. Some ingredients may work well together, while others may not. The player may need to use trial and error to discover the best combinations.
 * 	**Ingredients level:** There will be a primary ingredient, and the player will require a secondary ingredient to flavor it. Another option for alternative ingredients will be available, requiring the player to add additional ingredients to create the dish with the ideal flavor.
 * 	**Customization:** The player has complete freedom to create any dish they like, allowing for endless possibilities and encouraging creativity. They may be able to name their dishes, choose their own presentation styles, and customize the ingredients and cooking methods as they see fit.
@@ -78,7 +78,7 @@ The main objective of the game is to become the best chef in the world by satisf
 ![image](https://user-images.githubusercontent.com/52622064/220553417-0e9f8a88-712c-439c-8fca-2e9ac69e4148.png)
 
  
-### Customer satisfaction:
+### Customer satisfaction
 * 	**Taste Preferences:** Each customer may have different taste preferences and expectations, so the player will need to consider this when selecting ingredients and cooking methods. For example, some customers may prefer spicy food, while others may prefer sweet or sour flavors.
 * 	**Order Accuracy:** The player will need to fulfill each customer's order accurately and efficiently to ensure they are satisfied with the service. If the player makes mistakes, such as forgetting an ingredient, the customer may be unhappy and leave a negative review or customer will not may any money.
 * 	**Customer Feedback:** After each order, the customer may leave feedback on the dish and service. The player can use this feedback to improve their skills and provide better service in the future.
@@ -90,7 +90,7 @@ The main objective of the game is to become the best chef in the world by satisf
 ![image](https://user-images.githubusercontent.com/52622064/220553509-6bfaac3d-2262-4613-9087-66b85a12efcf.png)
 
  
-### Story progression:
+### Story progression
 * 	**Customer Interactions:** The player's interactions with customers may impact the story progression. Depending on the choices the player makes, they may encounter different customers with unique personalities, motivations, and preferences. 
 * 	**Quests or Challenges:** The player may encounter various quests or challenges that must be completed to progress the story. These quests may require the player to obtain specific ingredients, complete orders perfectly for certain customers or give unappropriate order to the customers.
 * 	**Time-Based Progression:** The story may progress over time, with the player unlocking new locations, customers, special ingredient unlock and challenges as they improve their cooking skills and reputation. As the story progresses, the challenges and difficulty may increase, requiring the player to continually improve and adapt.
@@ -130,14 +130,14 @@ Click here: [Character Information](https://brainstationo365-my.sharepoint.com/:
 
 # Game Play I/O Controls & GUI Interfaces
 ## Game Play I/O Controls
-### Input Controls:
+### Input Controls
 * 	**Tap:** to continue the game or story progression
 * 	**Drag:** to move ingredients from inventory to the magic pot
 * 	**Tap on dish:** to serve customers
 * 	**Filter:** to find specific ingredients from market or inventory
 * 	**Type and Search:** to search for a particular ingredient from market or inventory
 
-### Output Controls:
+### Output Controls
 Visual feedback: to show the progress of story, customer feedback and reward money
 
 ### GUI Interfaces
